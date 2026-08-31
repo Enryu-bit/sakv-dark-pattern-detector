@@ -1,6 +1,6 @@
 # SakV
 
-Dark patter recognition extension
+Dark pattern recognition extension
 
 
 will write up installation guide later
